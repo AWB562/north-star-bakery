@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="North Star Bakery — neighborhood breads, pastries, and celebration cakes, freshly made in Brooklyn.">
+  <title>North Star Bakery | Handmade in the neighborhood</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="North Star Bakery home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 44 44"><path d="M22 3l3.2 12.6L38 12l-6.5 10.8L43 27l-13.8 2.6L31 43l-9-10.5L13 43l1.8-13.4L1 27l11.5-4.2L6 12l12.8 3.6L22 3z"/></svg>
+      </span>
+      <span>North Star <b>Bakery</b></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="products.html">Our goods</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="header-order" href="mailto:hello@northstarbakery.com?subject=Pre-order inquiry">Pre-order <span aria-hidden="true">↗</span></a>
+    <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Neighborhood bakery · Brooklyn</p>
+        <h1>Good mornings<br>start <em>here.</em></h1>
+        <p class="hero-lede">Slow-fermented loaves, flaky pastries, and cakes made for gathering—all from our corner kitchen.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="products.html">Explore our goods <span aria-hidden="true">→</span></a>
+          <a class="text-link" href="#visit">Plan a visit</a>
+        </div>
+      </div>
+      <div class="hero-image" role="img" aria-label="Freshly baked bread and pastries on a bakery counter">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1400&q=85" alt="Fresh artisan breads in a bakery">
+        <div class="baked-stamp" aria-label="Baked fresh daily">
+          <span>BAKED</span><strong>daily</strong><span>WITH CARE</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="known-for" id="about">
+      <div class="section-heading">
+        <p class="eyebrow"><span></span> What we're known for</p>
+        <h2>Made slowly.<br>Shared happily.</h2>
+      </div>
+      <div class="known-grid">
+        <article>
+          <span class="feature-number">01</span>
+          <div class="feature-icon" aria-hidden="true">〰</div>
+          <h3>Patiently proofed</h3>
+          <p>Our sourdough rests for 24–36 hours for deep flavor, crackly crust, and a tender crumb.</p>
+        </article>
+        <article>
+          <span class="feature-number">02</span>
+          <div class="feature-icon" aria-hidden="true">✦</div>
+          <h3>Butter-laminated</h3>
+          <p>Hand-folded croissants and seasonal morning treats, baked in small batches all day.</p>
+        </article>
+        <article>
+          <span class="feature-number">03</span>
+          <div class="feature-icon" aria-hidden="true">◯</div>
+          <h3>Made for milestones</h3>
+          <p>Thoughtful celebration cakes, tray bakes, and platters for tablefuls of people.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="feature-week">
+      <div class="feature-photo">
+        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1000&q=85" alt="Golden almond croissants">
+      </div>
+      <div class="feature-copy">
+        <p class="eyebrow light"><span></span> Featured this week</p>
+        <div class="feature-title-row">
+          <h2>Almond<br>croissants</h2>
+          <p class="feature-price">$6 <small>each</small></p>
+        </div>
+        <p>Twice-baked croissants filled with fragrant almond cream, finished with toasted almonds and powdered sugar.</p>
+        <a class="button button-light" href="mailto:hello@northstarbakery.com?subject=Almond croissant pre-order">Pre-order a batch <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="visit" id="visit">
+      <div class="visit-heading">
+        <p class="eyebrow"><span></span> Come by soon</p>
+        <h2>Your neighborhood<br>bakery &amp; coffee stop.</h2>
+      </div>
+      <div class="visit-details">
+        <div>
+          <p class="detail-label">Find us</p>
+          <address>84 Baker Street<br>Brooklyn, NY 11222</address>
+          <a href="https://maps.google.com/?q=84+Baker+Street+Brooklyn+NY" target="_blank" rel="noopener">Get directions <span aria-hidden="true">↗</span></a>
+        </div>
+        <div>
+          <p class="detail-label">Opening hours</p>
+          <dl class="hours">
+            <div><dt>Mon–Fri</dt><dd>7am–4pm</dd></div>
+            <div><dt>Saturday</dt><dd>8am–5pm</dd></div>
+            <div><dt>Sunday</dt><dd>8am–3pm</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 44 44"><path d="M22 3l3.2 12.6L38 12l-6.5 10.8L43 27l-13.8 2.6L31 43l-9-10.5L13 43l1.8-13.4L1 27l11.5-4.2L6 12l12.8 3.6L22 3z"/></svg></span>
+      <span>North Star <b>Bakery</b></span>
+    </a>
+    <p>Fresh bread. Warm welcomes.</p>
+    <div class="footer-links">
+      <a href="mailto:hello@northstarbakery.com">Email</a>
+      <a href="#" aria-label="Instagram">Instagram</a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

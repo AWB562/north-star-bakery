@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore breads, pastries, and celebration cakes at North Star Bakery.">
+  <title>Our Goods | North Star Bakery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="products-page">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="North Star Bakery home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 44 44"><path d="M22 3l3.2 12.6L38 12l-6.5 10.8L43 27l-13.8 2.6L31 43l-9-10.5L13 43l1.8-13.4L1 27l11.5-4.2L6 12l12.8 3.6L22 3z"/></svg></span>
+      <span>North Star <b>Bakery</b></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a class="active" href="products.html">Our goods</a>
+      <a href="index.html#visit">Visit</a>
+    </nav>
+    <a class="header-order" href="mailto:hello@northstarbakery.com?subject=Pre-order inquiry">Pre-order <span aria-hidden="true">↗</span></a>
+    <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <p class="eyebrow"><span></span> Baked here, every day</p>
+      <h1>Our goods</h1>
+      <p>From a crusty loaf for tonight's table to a cake for everyone's big day.</p>
+    </section>
+
+    <div class="category-tabs" role="navigation" aria-label="Product categories">
+      <a class="selected" href="#breads">Breads</a>
+      <a href="#pastries">Pastries</a>
+      <a href="#cakes">Cakes &amp; events</a>
+    </div>
+
+    <section class="product-category" id="breads">
+      <div class="category-heading">
+        <p>01</p>
+        <h2>Breads</h2>
+        <p>Slow-fermented, naturally leavened, and baked until beautifully bronzed.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1585478259715-876acc5be8eb?auto=format&fit=crop&w=900&q=85" alt="Country sourdough loaf"></div>
+          <div class="product-info"><div><h3>Country Sourdough</h3><p>Our signature 36-hour loaf</p></div><strong>$9</strong></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=900&q=85" alt="Seeded whole grain bread"></div>
+          <div class="product-info"><div><h3>Seeded Rye</h3><p>Whole grain, sesame &amp; caraway</p></div><strong>$11</strong></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85" alt="Fresh baguettes"></div>
+          <div class="product-info"><div><h3>Neighborhood Baguette</h3><p>Crackly crust, soft center</p></div><strong>$6</strong></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="product-category alternate" id="pastries">
+      <div class="category-heading">
+        <p>02</p>
+        <h2>Pastries</h2>
+        <p>Flaky, buttery morning treats—and a few sweet little surprises.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=85" alt="Butter croissants"></div>
+          <div class="product-info"><div><h3>Butter Croissant</h3><p>Classic, crisp &amp; deeply buttery</p></div><strong>$5</strong></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1623334044303-241021148842?auto=format&fit=crop&w=900&q=85" alt="Fruit danish pastry"></div>
+          <div class="product-info"><div><h3>Seasonal Danish</h3><p>Fruit, vanilla cream &amp; glaze</p></div><strong>$6</strong></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1600431562968-ef337c7e3adf?auto=format&fit=crop&w=900&q=85" alt="Morning buns with cinnamon"></div>
+          <div class="product-info"><div><h3>Maple Morning Bun</h3><p>Cinnamon sugar &amp; maple glaze</p></div><strong>$6</strong></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="product-category" id="cakes">
+      <div class="category-heading">
+        <p>03</p>
+        <h2>Cakes &amp; events</h2>
+        <p>Celebration cakes, small gatherings, and everything worth sharing.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85" alt="Chocolate celebration cake"></div>
+          <div class="product-info"><div><h3>Celebration Cakes</h3><p>Custom sizes, flavors &amp; decoration</p></div><strong>$55+</strong></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=900&q=85" alt="Tray of cupcakes"></div>
+          <div class="product-info"><div><h3>Cupcake Platters</h3><p>Assorted seasonal bakes</p></div><strong>$36+</strong></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"><img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=900&q=85" alt="Assorted party pastries"></div>
+          <div class="product-info"><div><h3>Event Boxes</h3><p>Curated pastries for 12–40 guests</p></div><strong>$85+</strong></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="inquiry-banner">
+      <div>
+        <p class="eyebrow light"><span></span> Planning something special?</p>
+        <h2>Let's bake it together.</h2>
+      </div>
+      <a class="button button-light" href="mailto:hello@northstarbakery.com?subject=Bakery inquiry">Send an inquiry <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 44 44"><path d="M22 3l3.2 12.6L38 12l-6.5 10.8L43 27l-13.8 2.6L31 43l-9-10.5L13 43l1.8-13.4L1 27l11.5-4.2L6 12l12.8 3.6L22 3z"/></svg></span><span>North Star <b>Bakery</b></span></a>
+    <p>Fresh bread. Warm welcomes.</p>
+    <div class="footer-links"><a href="mailto:hello@northstarbakery.com">Email</a><a href="#" aria-label="Instagram">Instagram</a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
